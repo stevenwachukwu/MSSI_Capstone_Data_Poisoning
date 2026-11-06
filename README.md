@@ -12,10 +12,10 @@ What we used
 - Repeated runs: Five random seeds
   
 What each experiment does
-1. Experiment 1 — Basic poisoning: Compare a model trained on clean data with one trained on data containing 10% flipped labels.
-2. Experiment 2 — Different poisoning rates: Test how model performance changes at 0%, 5%, 10%, and 20% poisoning.
-3. Experiment 3 — Defense: Check whether filtering suspicious training samples detects poisoned labels and improves accuracy.
-4. Experiment 4 — Repeated runs and runtime: Compare results across five random seeds and measure how much extra time the defense takes.
+1. Experiment 1 — Basic poisoning: Compares a model trained on clean data with one trained on data containing 10% flipped labels.
+2. Experiment 2 — Different poisoning rates: Tests how model performance changes at 0%, 5%, 10%, and 20% poisoning.
+3. Experiment 3 — Defense: Checks whether filtering suspicious training samples detects poisoned labels and improves accuracy.
+4. Experiment 4 — Repeated runs and runtime: Compares results across five random seeds and measure how much extra time the defense takes.
    
 Experiments 2–4 are evaluated together by the expanded script.
 How to run the code
