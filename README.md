@@ -18,7 +18,8 @@ What each experiment does
 4. Experiment 4 — Repeated runs and runtime: Compares results across five random seeds and measure how much extra time the defense takes.
    
 Experiments 2–4 are evaluated together by the expanded script.
-How to run the code
+
+How to run the code:
 1. Download or clone this repository and open its folder in VS Code.
 2. Make sure Python 3 is installed.
 3. Open a terminal in the project folder and install the required packages:
@@ -30,6 +31,7 @@ How to run the code
 Note: If the python command is not recognized on Windows, try py instead. Run the scripts from the project folder so their output files are saved in the expected locations.
 
 Where to find the results
+
 Check the results/ folder for generated output, including:
 - summary.csv — average metrics for each poisoning rate and training scenario
 - all_runs.csv — individual results from the repeated trials
@@ -42,5 +44,5 @@ Main findings so far
 - The defense did not consistently improve accuracy and required additional computation time.
 These findings are specific to our dataset, model, attack method, and five random seeds; they should not be taken as results for all machine-learning systems.
 
-For teammates
+For teammates:
 You can review the Python scripts, run the experiments on your own computer, and compare your output with the files in results/. Before making changes to shared code, we should coordinate with each other so no one accidentally overwrites another person's work.
