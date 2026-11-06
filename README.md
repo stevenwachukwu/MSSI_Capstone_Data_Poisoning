@@ -1,6 +1,5 @@
 MSSI Capstone — Data Poisoning Experiment
 
-What is this project?
 This repository contains the technical experiment for our capstone project, Integrating AI-Related Risks into Cybersecurity Risk Management Frameworks.
 
 We tested how changing labels in machine-learning training data affects a model's predictions. We also tested a simple defense that tries to find and remove suspicious training samples.
