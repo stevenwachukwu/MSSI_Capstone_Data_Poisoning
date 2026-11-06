@@ -45,4 +45,5 @@ Main findings so far
 These findings are specific to our dataset, model, attack method, and five random seeds; they should not be taken as results for all machine-learning systems.
 
 For teammates:
+
 You can review the Python scripts, run the experiments on your own computer, and compare your output with the files in results/. Before making changes to shared code, we should coordinate with each other so no one accidentally overwrites another person's work.
